@@ -39,12 +39,7 @@ Werkt het best op een computer, in Chrome of Edge. Er is niets te installeren.
 
 Klik in de website op **Lokaal** en daarna op **Aan de pc: Brussel**.
 
-| Waar | Gebruiker | Wachtwoord |
-|---|---|---|
-| Windows | `student` | `Cisco12345!` |
-| PuTTY (routers, switches, firewalls) | `admin` | `cisco` |
-
-Deze logins bestaan alleen in de simulatie.
+De logins van de simulatie vind je in de **Help** op de laptop.
 
 ### 1. Ping naar New York
 
